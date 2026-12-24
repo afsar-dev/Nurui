@@ -49,8 +49,7 @@
         "clsx",
         "tailwind-merge",
         "lucide-react",
-        "framer-motion",
-        ""
+        "framer-motion"
       ],
       "registryDependencies": [],
       "files": [
@@ -89,6 +88,10 @@
         },
         {
           "path": "./src/components/nurui/rating-icon.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/data/testimonial.data.ts",
           "type": "registry:component"
         }
       ]
@@ -149,7 +152,7 @@
       "name": "news-letter",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["react-icons"],
+      "dependencies": ["react-icons", "react-hot-toast"],
       "registryDependencies": [],
       "files": [
         {
@@ -171,7 +174,8 @@
         "clsx",
         "tailwind-merge",
         "lucide-react",
-        "class-variance-authority"
+        "class-variance-authority",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -233,6 +237,10 @@
         {
           "path": "./src/components/nurui/rocket-scroll-to-top.tsx",
           "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/styles/footer.css",
+          "type": "registry:component"
         }
       ]
     },
@@ -241,7 +249,7 @@
       "name": "project-showcase",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "framer-motion", ""],
+      "dependencies": ["clsx", "tailwind-merge", "framer-motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -262,7 +270,7 @@
       "name": "animated-list",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react", ""],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -307,7 +315,9 @@
         "@radix-ui/react-slot",
         "@radix-ui/react-dialog",
         "lucide-react",
-        "@radix-ui/react-avatar"
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-visually-hidden",
+        "@radix-ui/react-icons"
       ],
       "registryDependencies": [],
       "files": [
@@ -344,7 +354,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/banner-demo.tsx",
@@ -360,7 +370,7 @@
       "name": "terminal",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react"],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -384,7 +394,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/banner-close-demo.tsx",
@@ -464,7 +474,7 @@
       "name": "bars-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -481,7 +491,7 @@
       "name": "gradient-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge"],
+      "dependencies": ["clsx", "tailwind-merge", "next-themes"],
       "registryDependencies": [],
       "files": [
         {
@@ -498,7 +508,7 @@
       "name": "jump-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react"],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -532,7 +542,7 @@
       "name": "hacker-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
@@ -549,11 +559,11 @@
       "name": "neural-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
-          "path": "./src/components/nurui/hacker-background.tsx",
+          "path": "./src/components/nurui/neural-background.tsx",
           "type": "registry:component"
         }
       ]
@@ -564,7 +574,7 @@
       "type": "registry:component",
       "devDependencies": [],
       "dependencies": ["clsx", "tailwind-merge", "motion", "lucide-react"],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/magnet-button-demo.tsx",
@@ -656,7 +666,8 @@
         "class-variance-authority",
         "clsx",
         "lucide-react",
-        "tailwind-merge"
+        "tailwind-merge",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -908,7 +919,8 @@
         "@react-three/fiber",
         "framer-motion",
         "clsx",
-        "tailwind-merge"
+        "tailwind-merge",
+        "three"
       ],
       "registryDependencies": [],
       "files": [
@@ -1030,7 +1042,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/research-hero-demo.tsx",
@@ -1054,6 +1066,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]
@@ -1081,6 +1097,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/spotlight-card.tsx",
           "type": "registry:component"
         }
       ]
@@ -1157,7 +1177,7 @@
       "name": "canvas-cursor",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
@@ -1353,6 +1373,10 @@
         },
         {
           "path": "./src/components/nurui/retro-cursor.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]

@@ -2,7 +2,8 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "news-letter",
   "dependencies": [
-    "react-icons"
+    "react-icons",
+    "react-hot-toast"
   ],
   "devDependencies": [],
   "registryDependencies": [],

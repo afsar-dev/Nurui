@@ -4,8 +4,7 @@
   "dependencies": [
     "clsx",
     "tailwind-merge",
-    "framer-motion",
-    ""
+    "framer-motion"
   ],
   "devDependencies": [],
   "registryDependencies": [],

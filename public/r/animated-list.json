@@ -4,8 +4,7 @@
   "dependencies": [
     "clsx",
     "tailwind-merge",
-    "motion/react",
-    ""
+    "motion"
   ],
   "devDependencies": [],
   "registryDependencies": [],

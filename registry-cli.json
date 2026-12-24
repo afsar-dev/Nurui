@@ -116,9 +116,13 @@
       "name": "news-letter",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["react-icons"],
+      "dependencies": ["react-icons", "react-hot-toast"],
       "registryDependencies": [],
       "files": [
+        {
+          "path": "./src/components/nurui/news-letter.tsx",
+          "type": "registry:component"
+        },
         {
           "path": "./src/components/nurui/animated-input.tsx",
           "type": "registry:component"
@@ -133,10 +137,15 @@
       "dependencies": [
         "lucide-react",
         "class-variance-authority",
-        "@left4code/svg-renderer"
+        "@left4code/svg-renderer",
+        "tailwind-merge"
       ],
       "registryDependencies": [],
       "files": [
+        {
+          "path": "./src/components/nurui/futrue-navbar.tsx",
+          "type": "registry:component"
+        },
         {
           "path": "./src/components/nurui/frame.tsx",
           "type": "registry:component"
@@ -155,6 +164,10 @@
       "dependencies": ["lucide-react", "motion"],
       "registryDependencies": [],
       "files": [
+        {
+          "path": "./src/components/nurui/hover-footer.tsx",
+          "type": "registry:component"
+        },
         {
           "path": "./src/components/nurui/text-hover-effect.tsx",
           "type": "registry:component"
@@ -212,7 +225,7 @@
       "name": "animated-list",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react", ""],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -221,6 +234,10 @@
         },
         {
           "path": "./src/components/nurui/notification.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/animated-list-items.tsx",
           "type": "registry:component"
         }
       ]
@@ -251,7 +268,8 @@
         "@radix-ui/react-slot",
         "@radix-ui/react-dialog",
         "lucide-react",
-        "@radix-ui/react-avatar"
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-icons"
       ],
       "registryDependencies": [],
       "files": [
@@ -277,7 +295,7 @@
       "name": "terminal",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -299,6 +317,10 @@
       "files": [
         {
           "path": "./src/components/nurui/banner.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/button.tsx",
           "type": "registry:component"
         }
       ]
@@ -357,7 +379,7 @@
       "name": "bars-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -370,7 +392,7 @@
       "name": "gradient-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [],
+      "dependencies": ["next-themes"],
       "registryDependencies": [],
       "files": [
         {
@@ -383,7 +405,7 @@
       "name": "jump-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -422,11 +444,11 @@
       "name": "neural-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": ["clsx", "tailwind-merge"],
       "registryDependencies": [],
       "files": [
         {
-          "path": "./src/components/nurui/hacker-background.tsx",
+          "path": "./src/components/nurui/neural-background.tsx",
           "type": "registry:component"
         }
       ]
@@ -436,11 +458,20 @@
       "name": "magnet-button",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion", "lucide-react"],
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "class-variance-authority",
+        "@radix-ui/react-slot"
+      ],
       "registryDependencies": [],
       "files": [
         {
           "path": "./src/components/nurui/magnet-button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/button.tsx",
           "type": "registry:component"
         }
       ]
@@ -509,7 +540,8 @@
         "class-variance-authority",
         "clsx",
         "lucide-react",
-        "tailwind-merge"
+        "tailwind-merge",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -708,7 +740,7 @@
       "name": "flow-form",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["@react-three/fiber", "framer-motion"],
+      "dependencies": ["@react-three/fiber", "framer-motion", "three"],
       "registryDependencies": [],
       "files": [
         {
@@ -744,6 +776,10 @@
       ],
       "registryDependencies": [],
       "files": [
+        {
+          "path": "./src/components/nurui/gradient-hero.tsx",
+          "type": "registry:component"
+        },
         {
           "path": "./src/components/nurui/gradient-grid-hero.tsx",
           "type": "registry:component"
@@ -823,6 +859,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]
