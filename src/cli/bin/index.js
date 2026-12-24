@@ -179,31 +179,26 @@ try {
 
   s.stop(colors.green(`✅ ${componentName} downloaded successfully!`));
 
-  if (match?.dependencies?.length) {
+  const deps = [...(match.dependencies || [])];
+  if (utilsCreated) {
+    deps.push("clsx", "tailwind-merge");
+  }
+
+  if (deps.length > 0) {
     const pm = detectPackageManager();
     const s2 = spinner();
+    const uniqueDeps = [...new Set(deps)];
+    s2.start(`📦 Installing dependencies with ${pm}: ${uniqueDeps.join(", ")}`);
 
-    const deps = [...(match.dependencies || [])];
-    if (utilsCreated) {
-      deps.push("clsx", "tailwind-merge");
-    }
+    const cmd = ["add", ...uniqueDeps];
+    const fallback = ["install", ...uniqueDeps];
 
-    if (deps.length > 0) {
-      const uniqueDeps = [...new Set(deps)];
-      s2.start(
-        `📦 Installing dependencies with ${pm}: ${uniqueDeps.join(", ")}`,
-      );
-
-      const cmd = ["add", ...uniqueDeps];
-      const fallback = ["install", ...uniqueDeps];
-
-      try {
-        await execa(pm, pm === "npm" ? fallback : cmd, { stdio: "inherit" });
-        s2.stop(colors.green("✅ Dependencies installed."));
-      } catch (err) {
-        s2.stop(colors.red("❌ Failed to install dependencies."));
-        console.error(err);
-      }
+    try {
+      await execa(pm, pm === "npm" ? fallback : cmd, { stdio: "inherit" });
+      s2.stop(colors.green("✅ Dependencies installed."));
+    } catch (err) {
+      s2.stop(colors.red("❌ Failed to install dependencies."));
+      console.error(err);
     }
   }
 
