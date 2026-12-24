@@ -9,7 +9,9 @@
     "lucide-react"
   ],
   "devDependencies": [],
-  "registryDependencies": [],
+  "registryDependencies": [
+    "button"
+  ],
   "files": [
     {
       "path": "src/components/nurui/banner-close-demo.tsx",

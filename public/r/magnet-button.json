@@ -8,7 +8,9 @@
     "lucide-react"
   ],
   "devDependencies": [],
-  "registryDependencies": [],
+  "registryDependencies": [
+    "button"
+  ],
   "files": [
     {
       "path": "src/components/nurui/magnet-button-demo.tsx",

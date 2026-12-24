@@ -89,6 +89,10 @@
         {
           "path": "./src/components/nurui/rating-icon.tsx",
           "type": "registry:component"
+        },
+        {
+          "path": "./src/data/testimonial.data.ts",
+          "type": "registry:component"
         }
       ]
     },
@@ -233,6 +237,10 @@
         {
           "path": "./src/components/nurui/rocket-scroll-to-top.tsx",
           "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/styles/footer.css",
+          "type": "registry:component"
         }
       ]
     },
@@ -346,7 +354,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/banner-demo.tsx",
@@ -386,7 +394,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/banner-close-demo.tsx",
@@ -555,7 +563,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "./src/components/nurui/hacker-background.tsx",
+          "path": "./src/components/nurui/neural-background.tsx",
           "type": "registry:component"
         }
       ]
@@ -566,7 +574,7 @@
       "type": "registry:component",
       "devDependencies": [],
       "dependencies": ["clsx", "tailwind-merge", "motion", "lucide-react"],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/magnet-button-demo.tsx",
@@ -1034,7 +1042,7 @@
         "@radix-ui/react-slot",
         "lucide-react"
       ],
-      "registryDependencies": [],
+      "registryDependencies": ["button"],
       "files": [
         {
           "path": "./src/components/nurui/research-hero-demo.tsx",
@@ -1058,6 +1066,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]
@@ -1085,6 +1097,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/spotlight-card.tsx",
           "type": "registry:component"
         }
       ]
@@ -1357,6 +1373,10 @@
         },
         {
           "path": "./src/components/nurui/retro-cursor.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]

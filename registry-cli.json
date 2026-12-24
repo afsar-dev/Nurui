@@ -120,6 +120,10 @@
       "registryDependencies": [],
       "files": [
         {
+          "path": "./src/components/nurui/news-letter.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "./src/components/nurui/animated-input.tsx",
           "type": "registry:component"
         }
@@ -139,6 +143,10 @@
       "registryDependencies": [],
       "files": [
         {
+          "path": "./src/components/nurui/futrue-navbar.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "./src/components/nurui/frame.tsx",
           "type": "registry:component"
         },
@@ -156,6 +164,10 @@
       "dependencies": ["lucide-react", "motion"],
       "registryDependencies": [],
       "files": [
+        {
+          "path": "./src/components/nurui/hover-footer.tsx",
+          "type": "registry:component"
+        },
         {
           "path": "./src/components/nurui/text-hover-effect.tsx",
           "type": "registry:component"
@@ -222,6 +234,10 @@
         },
         {
           "path": "./src/components/nurui/notification.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/animated-list-items.tsx",
           "type": "registry:component"
         }
       ]
@@ -301,6 +317,10 @@
       "files": [
         {
           "path": "./src/components/nurui/banner.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/button.tsx",
           "type": "registry:component"
         }
       ]
@@ -428,7 +448,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "./src/components/nurui/hacker-background.tsx",
+          "path": "./src/components/nurui/neural-background.tsx",
           "type": "registry:component"
         }
       ]
@@ -438,11 +458,20 @@
       "name": "magnet-button",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion", "lucide-react"],
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "class-variance-authority",
+        "@radix-ui/react-slot"
+      ],
       "registryDependencies": [],
       "files": [
         {
           "path": "./src/components/nurui/magnet-button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/components/nurui/button.tsx",
           "type": "registry:component"
         }
       ]
@@ -748,6 +777,10 @@
       "registryDependencies": [],
       "files": [
         {
+          "path": "./src/components/nurui/gradient-hero.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "./src/components/nurui/gradient-grid-hero.tsx",
           "type": "registry:component"
         },
@@ -826,6 +859,10 @@
         },
         {
           "path": "./src/components/nurui/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "./src/utils/use-mouse-position.ts",
           "type": "registry:component"
         }
       ]
