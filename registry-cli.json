@@ -212,7 +212,7 @@
       "name": "animated-list",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react", ""],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -277,7 +277,7 @@
       "name": "terminal",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -357,7 +357,7 @@
       "name": "bars-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -383,7 +383,7 @@
       "name": "jump-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -422,7 +422,7 @@
       "name": "neural-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": ["clsx", "tailwind-merge"],
       "registryDependencies": [],
       "files": [
         {

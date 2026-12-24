@@ -5,8 +5,7 @@
     "clsx",
     "tailwind-merge",
     "lucide-react",
-    "framer-motion",
-    ""
+    "framer-motion"
   ],
   "devDependencies": [],
   "registryDependencies": [],

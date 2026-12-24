@@ -1,9 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "canvas-cursor",
-  "dependencies": [
-    ""
-  ],
+  "dependencies": [],
   "devDependencies": [],
   "registryDependencies": [],
   "files": [

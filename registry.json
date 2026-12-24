@@ -49,8 +49,7 @@
         "clsx",
         "tailwind-merge",
         "lucide-react",
-        "framer-motion",
-        ""
+        "framer-motion"
       ],
       "registryDependencies": [],
       "files": [
@@ -241,7 +240,7 @@
       "name": "project-showcase",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "framer-motion", ""],
+      "dependencies": ["clsx", "tailwind-merge", "framer-motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -262,7 +261,7 @@
       "name": "animated-list",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react", ""],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -360,7 +359,7 @@
       "name": "terminal",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react"],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -464,7 +463,7 @@
       "name": "bars-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["motion/react"],
+      "dependencies": ["motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -498,7 +497,7 @@
       "name": "jump-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge", "motion/react"],
+      "dependencies": ["clsx", "tailwind-merge", "motion"],
       "registryDependencies": [],
       "files": [
         {
@@ -532,7 +531,7 @@
       "name": "hacker-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
@@ -549,7 +548,7 @@
       "name": "neural-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
@@ -1157,7 +1156,7 @@
       "name": "canvas-cursor",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [""],
+      "dependencies": [],
       "registryDependencies": [],
       "files": [
         {
