@@ -148,7 +148,7 @@
       "name": "news-letter",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["react-icons"],
+      "dependencies": ["react-icons", "react-hot-toast"],
       "registryDependencies": [],
       "files": [
         {
@@ -170,7 +170,8 @@
         "clsx",
         "tailwind-merge",
         "lucide-react",
-        "class-variance-authority"
+        "class-variance-authority",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -306,7 +307,9 @@
         "@radix-ui/react-slot",
         "@radix-ui/react-dialog",
         "lucide-react",
-        "@radix-ui/react-avatar"
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-visually-hidden",
+        "@radix-ui/react-icons"
       ],
       "registryDependencies": [],
       "files": [
@@ -480,7 +483,7 @@
       "name": "gradient-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["clsx", "tailwind-merge"],
+      "dependencies": ["clsx", "tailwind-merge", "next-themes"],
       "registryDependencies": [],
       "files": [
         {
@@ -655,7 +658,8 @@
         "class-variance-authority",
         "clsx",
         "lucide-react",
-        "tailwind-merge"
+        "tailwind-merge",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -907,7 +911,8 @@
         "@react-three/fiber",
         "framer-motion",
         "clsx",
-        "tailwind-merge"
+        "tailwind-merge",
+        "three"
       ],
       "registryDependencies": [],
       "files": [

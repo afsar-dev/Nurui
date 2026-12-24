@@ -8,7 +8,9 @@
     "@radix-ui/react-slot",
     "@radix-ui/react-dialog",
     "lucide-react",
-    "@radix-ui/react-avatar"
+    "@radix-ui/react-avatar",
+    "@radix-ui/react-visually-hidden",
+    "@radix-ui/react-icons"
   ],
   "devDependencies": [],
   "registryDependencies": [],

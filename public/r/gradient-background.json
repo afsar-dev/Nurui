@@ -3,7 +3,8 @@
   "name": "gradient-background",
   "dependencies": [
     "clsx",
-    "tailwind-merge"
+    "tailwind-merge",
+    "next-themes"
   ],
   "devDependencies": [],
   "registryDependencies": [],

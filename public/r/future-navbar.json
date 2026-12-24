@@ -5,7 +5,8 @@
     "clsx",
     "tailwind-merge",
     "lucide-react",
-    "class-variance-authority"
+    "class-variance-authority",
+    "@left4code/svg-renderer"
   ],
   "devDependencies": [],
   "registryDependencies": [],

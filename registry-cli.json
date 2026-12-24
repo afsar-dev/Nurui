@@ -116,7 +116,7 @@
       "name": "news-letter",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["react-icons"],
+      "dependencies": ["react-icons", "react-hot-toast"],
       "registryDependencies": [],
       "files": [
         {
@@ -133,7 +133,8 @@
       "dependencies": [
         "lucide-react",
         "class-variance-authority",
-        "@left4code/svg-renderer"
+        "@left4code/svg-renderer",
+        "tailwind-merge"
       ],
       "registryDependencies": [],
       "files": [
@@ -251,7 +252,8 @@
         "@radix-ui/react-slot",
         "@radix-ui/react-dialog",
         "lucide-react",
-        "@radix-ui/react-avatar"
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-icons"
       ],
       "registryDependencies": [],
       "files": [
@@ -370,7 +372,7 @@
       "name": "gradient-background",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": [],
+      "dependencies": ["next-themes"],
       "registryDependencies": [],
       "files": [
         {
@@ -509,7 +511,8 @@
         "class-variance-authority",
         "clsx",
         "lucide-react",
-        "tailwind-merge"
+        "tailwind-merge",
+        "@left4code/svg-renderer"
       ],
       "registryDependencies": [],
       "files": [
@@ -708,7 +711,7 @@
       "name": "flow-form",
       "type": "registry:component",
       "devDependencies": [],
-      "dependencies": ["@react-three/fiber", "framer-motion"],
+      "dependencies": ["@react-three/fiber", "framer-motion", "three"],
       "registryDependencies": [],
       "files": [
         {
