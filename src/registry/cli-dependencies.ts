@@ -55,22 +55,22 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
     {
       label: "npm",
       command:
-        "npm i class-variance-authority clsx tailwind-merge lucide-react",
+        "npm i class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "pnpm",
       command:
-        "pnpm add class-variance-authority clsx tailwind-merge lucide-react",
+        "pnpm add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "bun",
       command:
-        "bun add class-variance-authority clsx tailwind-merge lucide-react",
+        "bun add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "yarn",
       command:
-        "yarn add class-variance-authority clsx tailwind-merge lucide-react",
+        "yarn add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
   ],
 
@@ -129,19 +129,19 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
   "animated-list": [
     {
       label: "npm",
-      command: "npm i clsx tailwind-merge motion/react",
+      command: "npm i clsx tailwind-merge motion",
     },
     {
       label: "pnpm",
-      command: "pnpm add clsx tailwind-merge motion/react",
+      command: "pnpm add clsx tailwind-merge motion",
     },
     {
       label: "bun",
-      command: "bun add clsx tailwind-merge motion/react",
+      command: "bun add clsx tailwind-merge motion",
     },
     {
       label: "yarn",
-      command: "yarn add clsx tailwind-merge motion/react",
+      command: "yarn add clsx tailwind-merge motion",
     },
   ],
   "progress-bar": [
@@ -165,19 +165,19 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
   terminal: [
     {
       label: "npm",
-      command: "npm i clsx tailwind-merge motion/react",
+      command: "npm i clsx tailwind-merge motion",
     },
     {
       label: "pnpm",
-      command: "pnpm add clsx tailwind-merge motion/react",
+      command: "pnpm add clsx tailwind-merge motion",
     },
     {
       label: "bun",
-      command: "bun add clsx tailwind-merge motion/react",
+      command: "bun add clsx tailwind-merge motion",
     },
     {
       label: "yarn",
-      command: "yarn add clsx tailwind-merge motion/react",
+      command: "yarn add clsx tailwind-merge motion",
     },
   ],
   banner: [
@@ -212,22 +212,22 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
     {
       label: "npm",
       command:
-        "npm i clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react",
+        "npm i clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react @radix-ui/react-icons @radix-ui/react-avatar",
     },
     {
       label: "pnpm",
       command:
-        "pnpm add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react",
+        "pnpm add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react @radix-ui/react-icons @radix-ui/react-avatar",
     },
     {
       label: "bun",
       command:
-        "bun add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react",
+        "bun add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react @radix-ui/react-icons @radix-ui/react-avatar",
     },
     {
       label: "yarn",
       command:
-        "yarn add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react",
+        "yarn add clsx tailwind-merge class-variance-authority @radix-ui/react-slot @radix-ui/react-dialog lucide-react @radix-ui/react-icons @radix-ui/react-avatar",
     },
   ],
 
@@ -275,37 +275,37 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
   "bars-background": [
     {
       label: "npm",
-      command: "npm i  motion/react",
+      command: "npm i  motion",
     },
     {
       label: "pnpm",
-      command: "pnpm add  motion/react",
+      command: "pnpm add  motion",
     },
     {
       label: "bun",
-      command: "bun add  motion/react",
+      command: "bun add  motion",
     },
     {
       label: "yarn",
-      command: "yarn add  motion/react",
+      command: "yarn add  motion",
     },
   ],
   "jump-background": [
     {
       label: "npm",
-      command: "npm i  clsx tailwind-merge motion/react",
+      command: "npm i  clsx tailwind-merge motion",
     },
     {
       label: "pnpm",
-      command: "pnpm add  clsx tailwind-merge motion/react",
+      command: "pnpm add  clsx tailwind-merge motion",
     },
     {
       label: "bun",
-      command: "bun add  clsx tailwind-merge motion/react",
+      command: "bun add  clsx tailwind-merge motion",
     },
     {
       label: "yarn",
-      command: "yarn add  clsx tailwind-merge motion/react",
+      command: "yarn add  clsx tailwind-merge motion",
     },
   ],
   "virus-background": [
@@ -329,19 +329,19 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
   "gradient-background": [
     {
       label: "npm",
-      command: "npm i  clsx tailwind-merge",
+      command: "npm i  clsx tailwind-merge next-themes",
     },
     {
       label: "pnpm",
-      command: "pnpm add  clsx tailwind-merge",
+      command: "pnpm add  clsx tailwind-merge next-themes",
     },
     {
       label: "bun",
-      command: "bun add  clsx tailwind-merge",
+      command: "bun add  clsx tailwind-merge next-themes",
     },
     {
       label: "yarn",
-      command: "yarn add  clsx tailwind-merge",
+      command: "yarn add  clsx tailwind-merge next-themes",
     },
   ],
 
@@ -364,18 +364,25 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
     { label: "yarn", command: "yarn add react-icons" },
   ],
   "magnet-button": [
-    { label: "npm", command: "npm i clsx tailwind-merge motion lucide-react" },
+    {
+      label: "npm",
+      command:
+        "npm i clsx tailwind-merge motion lucide-react class-variance-authority @radix-ui/react-slot",
+    },
     {
       label: "pnpm",
-      command: "pnpm add clsx tailwind-merge motion lucide-react",
+      command:
+        "pnpm add clsx tailwind-merge motion lucide-react class-variance-authority @radix-ui/react-slot",
     },
     {
       label: "bun",
-      command: "bun add clsx tailwind-merge motion lucide-react",
+      command:
+        "bun add clsx tailwind-merge motion lucide-react class-variance-authority @radix-ui/react-slot",
     },
     {
       label: "yarn",
-      command: "yarn add clsx tailwind-merge motion lucide-react",
+      command:
+        "yarn add clsx tailwind-merge motion lucide-react class-variance-authority @radix-ui/react-slot",
     },
   ],
   "text-button": [
@@ -388,22 +395,22 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
     {
       label: "npm",
       command:
-        "npm i class-variance-authority clsx tailwind-merge lucide-react",
+        "npm i class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "pnpm",
       command:
-        "pnpm add class-variance-authority clsx tailwind-merge lucide-react",
+        "pnpm add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "bun",
       command:
-        "bun add class-variance-authority clsx tailwind-merge lucide-react",
+        "bun add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
     {
       label: "yarn",
       command:
-        "yarn add class-variance-authority clsx tailwind-merge lucide-react",
+        "yarn add class-variance-authority clsx tailwind-merge lucide-react @left4code/svg-renderer",
     },
   ],
   "play-button": [
@@ -590,19 +597,23 @@ export const cliDependenciesMap: Record<string, CliDependency[]> = {
   "flow-form": [
     {
       label: "npm",
-      command: "npm i @react-three/fiber framer-motion clsx tailwind-merge",
+      command:
+        "npm i @react-three/fiber framer-motion clsx tailwind-merge three",
     },
     {
       label: "pnpm",
-      command: "pnpm add @react-three/fiber framer-motion clsx tailwind-merge",
+      command:
+        "pnpm add @react-three/fiber framer-motion clsx tailwind-merge three",
     },
     {
       label: "bun",
-      command: "bun add @react-three/fiber framer-motion clsx tailwind-merge",
+      command:
+        "bun add @react-three/fiber framer-motion clsx tailwind-merge three",
     },
     {
       label: "yarn",
-      command: "yarn add @react-three/fiber framer-motion clsx tailwind-merge",
+      command:
+        "yarn add @react-three/fiber framer-motion clsx tailwind-merge three",
     },
   ],
 
